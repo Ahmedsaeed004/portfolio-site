@@ -1,117 +1,134 @@
 <!doctype html>
+<!-- build: 2026-12-25 dark-v1 -->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js");</script>
 <title>تقارير اختبار حقيقية — أحمد السعيد</title>
-<meta name="description" content="تلات تقارير باجات كتبتها بنفسي في تمرين على موقع تجريبي (saucedemo)، بخطوات التكرار والنتيجة المتوقعة ودرجة الخطورة.">
-<meta name="theme-color" content="#0f1720">
+<meta name="description" content="ثلاثة تقارير اختبار مكتوبة على موقع تجريبي: المشكلة، خطوات التكرار، النتيجة الفعلية والمتوقعة، ودرجة الخطورة.">
+<meta name="theme-color" content="#08090b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أحمد السعيد">
+<meta property="og:title" content="تقارير اختبار حقيقية — أحمد السعيد">
+<meta property="og:description" content="ثلاثة تقارير اختبار مكتوبة على موقع تجريبي: المشكلة، خطوات التكرار، النتيجة الفعلية والمتوقعة، ودرجة الخطورة.">
+<meta property="og:url" content="https://ahmedsaeed004.github.io/portfolio-site/">
+<meta property="og:image" content="https://ahmedsaeed004.github.io/portfolio-site/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ahmedsaeed004.github.io/portfolio-site/img/og.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="preload" href="fonts/almarai-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/almarai-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=1">
+<link rel="stylesheet" href="styles.css?v=1">
 </head>
 <body>
-
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="index.html">
       <span class="brand-mark">أ</span>
-      <span class="brand-text">أحمد السعيد<small>مواقع وتقرير اختبار</small></span>
+      <span class="brand-text">أحمد السعيد<small>تصميم وتطوير مواقع</small></span>
     </a>
-    <a class="btn btn-ghost btn-sm header-cta" href="index.html#qa">رجوع للبورتفوليو</a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="index.html#demos">النماذج</a>
+      <a href="index.html#work">شغل حقيقي</a>
+      <a href="index.html#services">الخدمات</a>
+      <a href="index.html#contact">تواصل</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://wa.me/201508915958?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%B4%D8%BA%D9%84%D9%83." target="_blank" rel="noopener">كلمني واتساب</a>
   </div>
 </header>
 
 <main>
-  <section class="section">
+  <section class="page-head">
     <div class="wrap">
-      <p class="kicker">اختبار مواقع · QA</p>
-      <h1 class="page-title">تقارير اختبار حقيقية</h1>
-      <p class="lead">دي تلات تقارير كتبتها بنفسي في تمرين على موقع تجريبي (saucedemo.com) — موقع بيعمل نفسه متجر إلكتروني. مش عميل، ومفيش أي بيانات عميل هنا. حاططها عشان تشوف شكل الشغل نفسه: المشكلة، خطوات تكرارها، اللي المفروض يحصل، اللي حصل فعلًا، ودرجة الخطورة.</p>
-
-      <div class="rep-list">
-
-        <article class="rep">
-          <div class="rep-head">
-            <span class="rep-n">01</span>
-            <h2>زر «أضف للسلة» مش بيشتغل في بعض المنتجات</h2>
-            <span class="sev sev-high">High</span>
-          </div>
-          <p class="rep-ar">أخطر واحدة في التلاتة: العميل بيضغط يشتري ومفيش حاجة بتتضاف، يعني الطلب ضايع.</p>
-          <div class="rep-en" dir="ltr">
-            <p class="rep-line"><span class="k">Environment</span> saucedemo.com · problem_user · Chrome</p>
-            <p class="rep-line"><span class="k">Steps to reproduce</span></p>
-            <ol>
-              <li>Open saucedemo.com</li>
-              <li>Log in with problem_user / secret_sauce</li>
-              <li>Click “Add to cart” on a product</li>
-            </ol>
-            <p class="rep-line"><span class="k">Actual result</span> The product is not added to the cart.</p>
-            <p class="rep-line"><span class="k">Expected result</span> The product is added and the cart counter increases.</p>
-          </div>
-        </article>
-
-        <article class="rep">
-          <div class="rep-head">
-            <span class="rep-n">02</span>
-            <h2>كل المنتجات بتعرض نفس صورة الكلب</h2>
-            <span class="sev sev-mid">Medium</span>
-          </div>
-          <p class="rep-ar">الصورة الغلط مش بتمنع الشراء، بس بتضيّع ثقة العميل في المتجر.</p>
-          <div class="rep-en" dir="ltr">
-            <p class="rep-line"><span class="k">Environment</span> saucedemo.com · problem_user · Chrome</p>
-            <p class="rep-line"><span class="k">Steps to reproduce</span></p>
-            <ol>
-              <li>Open saucedemo.com</li>
-              <li>Log in with problem_user / secret_sauce</li>
-              <li>Open the products page</li>
-            </ol>
-            <p class="rep-line"><span class="k">Actual result</span> Every product shows the same picture of a dog holding a ball.</p>
-            <p class="rep-line"><span class="k">Expected result</span> Each product shows its own image.</p>
-          </div>
-        </article>
-
-        <article class="rep">
-          <div class="rep-head">
-            <span class="rep-n">03</span>
-            <h2>الترتيب (Sort) مش بيغيّر ترتيب المنتجات</h2>
-            <span class="sev sev-mid">Medium</span>
-          </div>
-          <p class="rep-ar">العميل بيختار «الأرخص الأول» والمنتجات بتفضل زي ما هي، فمش بيلاقي اللي بيدور عليه.</p>
-          <div class="rep-en" dir="ltr">
-            <p class="rep-line"><span class="k">Environment</span> saucedemo.com · problem_user · Chrome</p>
-            <p class="rep-line"><span class="k">Steps to reproduce</span></p>
-            <ol>
-              <li>Open saucedemo.com</li>
-              <li>Log in with problem_user / secret_sauce</li>
-              <li>Select “Price (low to high)” from the sort dropdown</li>
-            </ol>
-            <p class="rep-line"><span class="k">Actual result</span> The products do not rearrange.</p>
-            <p class="rep-line"><span class="k">Expected result</span> Products are sorted by price from low to high.</p>
-          </div>
-        </article>
-
-      </div>
-
-      <div class="rep-foot">
-        <p>كل تقرير فيه: عنوان واضح، بيئة الاختبار، خطوات تكرار، النتيجة الفعلية، النتيجة المتوقعة، ودرجة خطورة. ده اللي بيوصل لصاحب الموقع في تقرير اختبار كامل.</p>
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="https://wa.me/201508915958?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%B4%D8%BA%D9%84%D9%83." target="_blank" rel="noopener">عايز اختبار لموقعك؟ كلمني</a>
-          <a class="btn btn-ghost" href="index.html#qa">رجوع لقسم اختبار المواقع</a>
-        </div>
-      </div>
+      <a class="back-link" href="index.html">→ رجوع للبورتفوليو</a>
+      <h1>تقارير اختبار حقيقية</h1>
+      <p>تلات تقارير كتبتها بنفسي على موقع تجريبي (saucedemo.com) بيعمل نفسه متجر إلكتروني. مش عميل، ومفيش أي بيانات عميل هنا. حاططها عشان تشوف شكل الشغل نفسه: المشكلة، خطوات تكرارها، اللي المفروض يحصل، اللي حصل فعلًا، ودرجة الخطورة.</p>
     </div>
   </section>
+
+  <div class="wrap reports">
+
+    <article class="report reveal">
+      <div class="report-top">
+        <div>
+          <p class="report-n">01</p>
+          <h2>زر «أضف للسلة» مش بيشتغل في بعض المنتجات</h2>
+        </div>
+        <span class="sev sev-high">High</span>
+      </div>
+      <p class="report-did">أخطر واحدة في التلاتة: العميل بيضغط يشتري ومفيش حاجة بتتضاف، يعني الطلب ضايع.</p>
+      <p class="report-env">Environment: saucedemo.com · problem_user · Chrome</p>
+      <dl>
+        <dt>Steps to reproduce</dt>
+        <dd><ol><li>Open saucedemo.com</li><li>Log in with problem_user / secret_sauce</li><li>Click “Add to cart” on a product</li></ol></dd>
+        <dt>Actual result</dt>
+        <dd>The product is not added to the cart.</dd>
+        <dt>Expected result</dt>
+        <dd class="expected">The product is added and the cart counter increases.</dd>
+      </dl>
+    </article>
+
+    <article class="report reveal">
+      <div class="report-top">
+        <div>
+          <p class="report-n">02</p>
+          <h2>كل المنتجات بتعرض نفس صورة الكلب</h2>
+        </div>
+        <span class="sev sev-mid">Medium</span>
+      </div>
+      <p class="report-did">الصورة الغلط مش بتمنع الشراء، بس بتضيّع ثقة العميل في المتجر.</p>
+      <p class="report-env">Environment: saucedemo.com · problem_user · Chrome</p>
+      <dl>
+        <dt>Steps to reproduce</dt>
+        <dd><ol><li>Open saucedemo.com</li><li>Log in with problem_user / secret_sauce</li><li>Open the products page</li></ol></dd>
+        <dt>Actual result</dt>
+        <dd>Every product shows the same picture of a dog holding a ball.</dd>
+        <dt>Expected result</dt>
+        <dd class="expected">Each product shows its own image.</dd>
+      </dl>
+    </article>
+
+    <article class="report reveal">
+      <div class="report-top">
+        <div>
+          <p class="report-n">03</p>
+          <h2>الترتيب (Sort) مش بيغيّر ترتيب المنتجات</h2>
+        </div>
+        <span class="sev sev-mid">Medium</span>
+      </div>
+      <p class="report-did">العميل بيختار «الأرخص الأول» والمنتجات بتفضل زي ما هي، فمش بيلاقي اللي بيدور عليه.</p>
+      <p class="report-env">Environment: saucedemo.com · problem_user · Chrome</p>
+      <dl>
+        <dt>Steps to reproduce</dt>
+        <dd><ol><li>Open saucedemo.com</li><li>Log in with problem_user / secret_sauce</li><li>Select “Price (low to high)” from the sort dropdown</li></ol></dd>
+        <dt>Actual result</dt>
+        <dd>The products do not rearrange.</dd>
+        <dt>Expected result</dt>
+        <dd class="expected">Products are sorted by price from low to high.</dd>
+      </dl>
+    </article>
+
+    <p class="demo-hint">كل تقرير فيه: عنوان واضح، بيئة الاختبار، خطوات تكرار، النتيجة الفعلية، النتيجة المتوقعة، ودرجة خطورة. ده اللي بيوصل لصاحب الموقع في تقرير اختبار كامل.</p>
+
+    <div class="contact-actions">
+      <a class="btn btn-primary" href="https://wa.me/201508915958?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9." target="_blank" rel="noopener">عايز اختبار لموقعك؟ كلمني</a>
+      <a class="btn btn-ghost" href="index.html#services">رجوع للخدمات</a>
+    </div>
+  </div>
 </main>
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <p>أحمد السعيد — مواقع وتقرير اختبار لموقعك، المنصورة والدقهلية.</p>
-    <p class="muted">© 2026</p>
+    <p>أحمد السعيد — تصميم وتطوير مواقع، المنصورة والدقهلية.</p>
+    <p>© 2026</p>
   </div>
 </footer>
 
+<script src="app.js?v=1" defer></script>
 </body>
 </html>
